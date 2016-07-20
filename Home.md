@@ -113,7 +113,7 @@ window = window.frames["iframeId"].window;
 
 - <http://www.runoob.com/jsref/prop-frame-contentwindow.html>
 
-- <http://www.jb51.net/article/39489.htm">
+- <http://www.jb51.net/article/39489.htm>
 
 
 所有主要浏览器都支持 contentWindow 属性
