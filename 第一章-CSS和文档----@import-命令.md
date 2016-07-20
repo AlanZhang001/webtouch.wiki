@@ -17,23 +17,23 @@ import语句需要放在css文件或者style标签中，且必须放在开头部
  
 摘抄一位网友提供的外文文献 
 > Avoid CSS @import 
-Overview 
+>Overview 
  
-Using CSS @import in an external stylesheet can add additional delays during the loading of a web page. 
-Details 
+>Using CSS @import in an external stylesheet can add additional delays during the loading of a web page. 
+>Details 
  
-CSS @importallows stylesheets to import other stylesheets. When CSS @import isused from an external stylesheet, the browser is unable to downloadthe stylesheets in parallel, which adds additional round-trip timesto the overall page load. For instance, iffirst.css contains the following content: 
+>CSS @importallows stylesheets to import other stylesheets. When CSS @import isused from an external stylesheet, the >browser is unable to downloadthe stylesheets in parallel, which adds additional round-trip timesto the overall page load. >For instance, iffirst.css contains the following content: 
  
-@import url("second.css") 
+>@import url("second.css") 
  
-The browser must download, parse, andexecute first.css before it is able to discover that itneeds to downloadsecond.css. 
-Recommendations 
+>The browser must download, parse, andexecute first.css before it is able to discover that itneeds to downloadsecond.css. 
+>Recommendations 
  
-Use the <link> tag instead of CSS @import 
-Instead of @import, use a <link> tag for each stylesheet. This allows the browser to download stylesheets in parallel, which results in faster page load times: 
+>Use the <link> tag instead of CSS @import 
+>Instead of @import, use a <link> tag for each stylesheet. This allows the browser to download stylesheets in parallel, >which results in faster page load times: 
  
-<link rel="stylesheet" href="first.css"> 
-<link rel="stylesheet" href="second.css"> 
+><link rel="stylesheet" href="first.css"> 
+><link rel="stylesheet" href="second.css"> 
  
 ###参看文章链接
 - <http://www.5icool.org/a/201306/a1898.html>
