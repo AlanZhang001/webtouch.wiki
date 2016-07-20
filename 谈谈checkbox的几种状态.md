@@ -87,5 +87,5 @@
 </ul>
 <p>&nbsp;</p>
 <h2>参考文档</h2>
-<p>https://css-tricks.com/indeterminate-checkboxes/</p>
-<p>http://lemmychrist.blog.163.com/blog/static/98732963201391485225489/</p>
+<https://css-tricks.com/indeterminate-checkboxes>
+<http://lemmychrist.blog.163.com/blog/static/98732963201391485225489/>
