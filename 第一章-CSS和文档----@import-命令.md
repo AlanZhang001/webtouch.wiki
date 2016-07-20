@@ -1,9 +1,7 @@
 ###前言
-     import命令使用的我平常碰见并不多，主要是使用link来引入样式，关于import的知识点，个人觉得更多是在于面试题中；
-
+import命令使用的我平常碰见并不多，主要是使用link来引入样式，关于import的知识点，个人觉得更多是在于面试题中；
 主要是区分import和link方式的区别，以及各自的有确定比较！
-
-     import语句需要放在css文件或者style标签中，且必须放在开头部分！
+import语句需要放在css文件或者style标签中，且必须放在开头部分！
 
 ###import和link方式的细微差别：
 
@@ -18,8 +16,7 @@
  
  
 摘抄一位网友提供的外文文献 
-> 
-Avoid CSS @import 
+> Avoid CSS @import 
 Overview 
  
 Using CSS @import in an external stylesheet can add additional delays during the loading of a web page. 
